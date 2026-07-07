@@ -316,9 +316,10 @@
 }
 
 .detail-card .pc-image-wrap img {
-  width: 164px;
-  height: 170px;
-  transform: translateY(-4px);
+  width: 134px;
+  height: 138px;
+  object-fit: contain;
+  transform: translateY(-18px);
 }
 
 .detail-card strong {
