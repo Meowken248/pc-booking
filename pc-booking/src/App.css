@@ -72,7 +72,8 @@
 }
 
 .select-screen {
-  transform: scale(1.30);
+  transform: scale(1.15) translateY(-4vh);
+  transform-origin: top center;
 }
 
 .screen-header {
@@ -286,7 +287,7 @@
 }
 
 .rent-screen .screen-header {
-  margin-bottom: 22px;
+  margin-bottom: 50px;
 }
 
 .rent-layout {
@@ -297,7 +298,8 @@
   gap: 46px;
   width: 100%;
   max-width: 920px;
-  transform: scale(1.30);
+  transform: scale(1.15) translateY(-2vh);
+  transform-origin: top center;
 }
 
 .detail-card {
@@ -648,8 +650,8 @@
 
 @media (max-width: 1200px) {
   .select-screen {
-    transform: scale(1.30);
-    transform-origin: center center;
+    transform: scale(1.15) translateY(-4vh);
+    transform-origin: top center;
   }
 
   .pc-grid {
