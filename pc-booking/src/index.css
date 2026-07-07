@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  --text: rgba(255, 255, 255, 0.82);
+  --muted: rgba(255, 255, 255, 0.56);
+  --line: rgba(255, 255, 255, 0.18);
+  --glass: rgba(86, 61, 84, 0.46);
+  --glass-strong: rgba(78, 54, 78, 0.62);
+  --accent-a: #806dff;
+  --accent-b: #f462d8;
+  --success: #45f2cf;
+  font-family: "Quicksand", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: #050308;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100dvh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+#root {
+  min-height: 100dvh;
+}
